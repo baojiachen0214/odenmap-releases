@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>OdenMap for Mac</title>
+    <sparkle:bundleIdentifier>com.jiachenbao.oden.direct</sparkle:bundleIdentifier>
+    <item>
+      <title>OdenMap 1.6 (27)</title>
+      <pubDate>Tue, 29 Dec 2026 14:05:14 GMT</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/baojiachen0214/odenmap-releases/releases/download/v1.6-27/OdenMap-1.6-27-macOS-Universal.dmg" type="application/octet-stream" length="46913966" sparkle:edSignature="fQzwzdFrCRxFYDxE21a4lNgbfLYPS3Re/MRyLhUF3JUyLfNJVcHkAfzBEAdMcugwwtYNlL6D6BuDKhDec0CpCA=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: ZuTrSVJdVJhV12YPPg++8RYgZ4gAn0nh6IAqmYY8Tj6GX6MfgKkDfh/RI393Yu+oagmAOfUNBUhfSIQ7Z9WkCA==
+length: 1137
+-->
