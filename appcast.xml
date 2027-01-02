@@ -5,6 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>OdenMap for Mac</title>
     <sparkle:bundleIdentifier>com.jiachenbao.oden.direct</sparkle:bundleIdentifier>
     <item>
+      <title>OdenMap 1.6.5 (30)</title>
+      <pubDate>Sat, 02 Jan 2027 04:08:30 GMT</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.6.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <odenEdition>trial</odenEdition>
+      <description sparkle:format="plain-text">Clearer version numbers
+Each Mac download now has a distinct version number, such as 1.6.5.
+
+History available offline
+Read the notes for 1.6.1 through 1.6.5 without going online.
+
+Compare before updating
+See both versions side by side. Rollbacks show the original version number.</description>
+      <odenReleaseNotes>{"en":[{"title":"Clearer version numbers","body":"Each Mac download now has a distinct version number, such as 1.6.5."},{"title":"History available offline","body":"Read the notes for 1.6.1 through 1.6.5 without going online."},{"title":"Compare before updating","body":"See both versions side by side. Rollbacks show the original version number."}],"ja":[{"title":"見分けやすいバージョン番号","body":"公式サイト版では、1.6.5 のように小さな更新も番号で区別できます。"},{"title":"オフラインで履歴を確認","body":"ネットに接続せずに 1.6.1 から 1.6.5 までの更新内容を読めます。"},{"title":"更新前にバージョンを比較","body":"現在と更新後の番号を並べて表示します。旧版に戻す際は元の番号で確認できます。"}],"ko":[{"title":"더 명확한 버전 번호","body":"공식 사이트 버전은 1.6.5처럼 작은 업데이트도 번호로 구분할 수 있습니다."},{"title":"오프라인 버전 기록","body":"인터넷 연결 없이 1.6.1부터 1.6.5까지의 변경 사항을 볼 수 있습니다."},{"title":"업데이트 전 버전 비교","body":"현재 버전과 새 버전을 나란히 확인하세요. 이전 버전은 원래 번호로 표시됩니다."}],"zh-Hans":[{"title":"更清晰的版本号","body":"官网版用三段版本号区分每次小更新。"},{"title":"离线查看历史","body":"离线也能查看 1.6.1 至 1.6.5 的更新说明。"},{"title":"更新前核对版本","body":"更新时对比两个版本，回退时显示原版本号。"}],"zh-Hant":[{"title":"更清楚的版本號","body":"官網版以三段式版本號區分每次小更新。"},{"title":"離線查看記錄","body":"離線也能查看 1.6.1 至 1.6.5 的更新說明。"},{"title":"更新前核對版本","body":"更新時比較兩個版本，回復時顯示原版本號。"}]}</odenReleaseNotes>
+      <enclosure url="https://github.com/baojiachen0214/odenmap-releases/releases/download/v1.6.5-30/OdenMap-1.6.5-30-macOS-Universal.dmg" type="application/octet-stream" length="47628214" sparkle:edSignature="kQ8q0LsJVH0SEb2fDKi6/s0kUc6m1KUdkrWJ8mnyB3QyeTzqvYa+0hNq9IgYgD+CO26sOB3vR/eZreerpUBvBw=="></enclosure>
+    </item>
+    <item>
       <title>OdenMap 1.6 (29)</title>
       <pubDate>Sat, 02 Jan 2027 03:36:23 GMT</pubDate>
       <sparkle:version>29</sparkle:version>
@@ -65,6 +83,6 @@ Update manually from build 26 without changing your trial dates.</description>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oeDkAQiX71WynfVl0jb9WnXsceeBKpRZQtCrkPeQ+hYvbNxw8ejhXuL0Sl4f3g4MSMt3T+ZHWw/h3CKB0y4gDA==
-length: 10220
+edSignature: BTMdLVaPECunfEw49thjkLXreHKg/08OZJ184fAXjB9kYzUDFQ06lGA7LFdzV3p3Q7oQRXlb5GjH4CB/u9LnBA==
+length: 13156
 -->
