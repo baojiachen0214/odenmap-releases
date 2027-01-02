@@ -5,15 +5,66 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>OdenMap for Mac</title>
     <sparkle:bundleIdentifier>com.jiachenbao.oden.direct</sparkle:bundleIdentifier>
     <item>
+      <title>OdenMap 1.6 (29)</title>
+      <pubDate>Sat, 02 Jan 2027 03:36:23 GMT</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <odenEdition>trial</odenEdition>
+      <description sparkle:format="plain-text">A new installer window
+Open the disk image and follow the coral arrow to drag OdenMap into Applications.
+
+Build highlights
+See the main change under each build number in Version history.
+
+Read notes offline
+Browse the changes in each 1.6 build, even without a connection.
+
+Sharper Mac icon
+Refined edges make OdenMap easier to spot at small sizes.</description>
+      <odenReleaseNotes>{"en":[{"title":"A new installer window","body":"Open the disk image and follow the coral arrow to drag OdenMap into Applications."},{"title":"Build highlights","body":"See the main change under each build number in Version history."},{"title":"Read notes offline","body":"Browse the changes in each 1.6 build, even without a connection."},{"title":"Sharper Mac icon","body":"Refined edges make OdenMap easier to spot at small sizes."}],"ja":[{"title":"新しいインストール画面","body":"珊瑚色の矢印に沿って OdenMap を「アプリケーション」にドラッグします。"},{"title":"ビルドごとの変更点","body":"バージョン履歴でビルド番号の下に主な変更点が表示されます。"},{"title":"オフラインでも確認","body":"通信できないときも、1.6 の各ビルドの更新内容を読めます。"},{"title":"小さくても見やすいアイコン","body":"アイコンの輪郭と比率を調整し、小さくても見分けやすくしました。"}],"ko":[{"title":"새로운 설치 화면","body":"산호색 화살표를 따라 OdenMap을 응용 프로그램 폴더로 드래그하세요."},{"title":"빌드별 주요 변경 사항","body":"버전 기록에서 빌드 번호 아래에 주요 변경 사항이 표시됩니다."},{"title":"오프라인에서도 확인","body":"인터넷 연결 없이도 1.6의 각 빌드별 변경 사항을 읽을 수 있습니다."},{"title":"선명해진 Mac 아이콘","body":"작은 크기에서도 알아보기 쉽도록 윤곽선과 비율을 조정했습니다."}],"zh-Hans":[{"title":"全新安装窗口","body":"沿珊瑚色箭头拖入“应用程序”，即可安装。"},{"title":"一眼区分构建","body":"历史列表在构建号下显示本次更新的重点。"},{"title":"离线查看更新","body":"补齐 1.6 各版说明，断网也能逐版查看。"},{"title":"小图标更清晰","body":"优化轮廓和比例，缩小后也容易辨认。"}],"zh-Hant":[{"title":"全新安裝視窗","body":"沿珊瑚色箭頭拖入「應用程式」即可安裝。"},{"title":"一眼區分組建","body":"版本記錄在組建編號下方顯示更新重點。"},{"title":"離線查看更新","body":"補齊 1.6 各版說明，離線時也能逐版查看。"},{"title":"小圖示更清晰","body":"調整輪廓與比例，縮小後也容易辨認。"}]}</odenReleaseNotes>
+      <enclosure url="https://github.com/baojiachen0214/odenmap-releases/releases/download/v1.6-29/OdenMap-1.6-29-macOS-Universal.dmg" type="application/octet-stream" length="47623901" sparkle:edSignature="8W6EdJfG76Rz1F3ywxyfcPbbLf4ztD5o8Lw8p+AK9ipzKqzTJoHbNSg7K4M8fLiJtDyRqlVjJUusFw0W9B1pCw=="></enclosure>
+    </item>
+    <item>
+      <title>OdenMap 1.6 (28)</title>
+      <pubDate>Fri, 01 Jan 2027 13:13:46 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <odenEdition>trial</odenEdition>
+      <enclosure url="https://github.com/baojiachen0214/odenmap-releases/releases/download/v1.6-28/OdenMap-1.6-28-macOS-Universal.dmg" type="application/octet-stream" length="47168032" sparkle:edSignature="O4ukpciW4gEFe4ZWZHdp0VCdJvblXQ6fHfxgBoPJ0I8rCWBoDtl9FNh3j3akrFxFTqlDaXv5X/4zfKUPindjDQ=="></enclosure>
+      <description sparkle:format="plain-text">Version history
+See what changed in each version and choose when to install.
+
+Large maps
+Select topics more accurately as large maps settle into place.
+
+Offline update guide
+Find steps for installing, cancelling and rolling back in the user guide.
+
+Help and privacy
+Contact support or read the privacy policy in About OdenMap.</description>
+      <odenReleaseNotes>{"en":[{"title":"Version history","body":"See what changed in each version and choose when to install."},{"title":"Large maps","body":"Select topics more accurately as large maps settle into place."},{"title":"Offline update guide","body":"Find steps for installing, cancelling and rolling back in the user guide."},{"title":"Help and privacy","body":"Contact support or read the privacy policy in About OdenMap."}],"ja":[{"title":"更新履歴","body":"各バージョンの変更点を確認し、好きなときに更新できます。"},{"title":"大きなマップ","body":"レイアウト計算を改善し、トピックをより正確に選択できるようにしました。"},{"title":"オフラインのガイド","body":"インストールや中止、以前のバージョンに戻す手順をヘルプで確認できます。"},{"title":"サポートとプライバシー","body":"「OdenMapについて」からサポートやプライバシーポリシーにアクセスできます。"}],"ko":[{"title":"버전 기록","body":"버전별 변경 사항을 확인하고 원하는 때에 업데이트하세요."},{"title":"큰 마인드맵","body":"큰 마인드맵에서도 원하는 주제를 더 정확히 선택할 수 있습니다."},{"title":"오프라인 도움말","body":"사용 설명서에서 설치, 취소 및 이전 버전으로 돌아가는 방법을 확인하세요."},{"title":"지원 및 개인정보 보호","body":"OdenMap 정보에서 지원팀에 문의하거나 개인정보 처리방침을 확인하세요."}],"zh-Hans":[{"title":"更新与历史版本","body":"在同一个窗口查看各版变化，选择何时安装。"},{"title":"大图选取","body":"优化大型导图的布局计算，点选节点更准确。"},{"title":"离线更新指南","body":"查阅安装、取消更新和回退的操作步骤。"},{"title":"联系与支持","body":"从“关于”联系支持或查看隐私政策。"}],"zh-Hant":[{"title":"更新與版本記錄","body":"在同一個視窗查看各版變化，選擇何時安裝。"},{"title":"大型心智圖","body":"改善大型心智圖的佈局計算，點選節點更準確。"},{"title":"離線更新指南","body":"查看安裝、取消更新和回復舊版的步驟。"},{"title":"聯絡與支援","body":"從「關於」聯絡支援或查看隱私權政策。"}]}</odenReleaseNotes>
+    </item>
+    <item>
       <title>OdenMap 1.6 (27)</title>
       <pubDate>Tue, 29 Dec 2026 14:05:14 GMT</pubDate>
       <sparkle:version>27</sparkle:version>
       <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/baojiachen0214/odenmap-releases/releases/download/v1.6-27/OdenMap-1.6-27-macOS-Universal.dmg" type="application/octet-stream" length="46913966" sparkle:edSignature="fQzwzdFrCRxFYDxE21a4lNgbfLYPS3Re/MRyLhUF3JUyLfNJVcHkAfzBEAdMcugwwtYNlL6D6BuDKhDec0CpCA=="></enclosure>
+      <description sparkle:format="plain-text">Automatic update checks
+Get a reminder when a new build is ready. You decide when to install.
+
+Check from the menu
+Use the OdenMap menu to check even when automatic checks are off.
+
+Keep your trial dates
+Update manually from build 26 without changing your trial dates.</description>
+      <odenReleaseNotes>{"en":[{"title":"Automatic update checks","body":"Get a reminder when a new build is ready. You decide when to install."},{"title":"Check from the menu","body":"Use the OdenMap menu to check even when automatic checks are off."},{"title":"Keep your trial dates","body":"Update manually from build 26 without changing your trial dates."}],"ja":[{"title":"アップデートの自動確認","body":"新しいバージョンを通知します。インストールの時期は自分で選べます。"},{"title":"メニューからも確認","body":"自動確認をオフにしても、OdenMap メニューから確認できます。"},{"title":"体験期間を引き継ぐ","body":"ビルド26から一度手動で更新すると、次回から通知を受け取れます。終了日は変わりません。"}],"ko":[{"title":"자동 업데이트 확인","body":"새 버전 알림을 받고 설치 시점을 직접 정할 수 있습니다."},{"title":"메뉴에서 직접 확인","body":"자동 확인을 꺼도 OdenMap 메뉴에서 새 버전을 확인할 수 있습니다."},{"title":"체험 기간 유지","body":"빌드 26에서 한 번만 직접 업데이트하면 이후 알림을 받습니다. 체험 종료일은 그대로입니다."}],"zh-Hans":[{"title":"自动检查更新","body":"有新版本时收到提醒，由你决定何时安装。"},{"title":"随时手动检查","body":"可从 OdenMap 菜单手动查找新版。"},{"title":"沿用试用进度","body":"从构建 26 手动升级，试用到期日不变。"}],"zh-Hant":[{"title":"自動檢查更新","body":"有新版本時收到通知，由你決定何時安裝。"},{"title":"隨時手動檢查","body":"可從 OdenMap 選單手動尋找新版。"},{"title":"保留試用進度","body":"從組建 26 手動更新，試用到期日不變。"}]}</odenReleaseNotes>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZuTrSVJdVJhV12YPPg++8RYgZ4gAn0nh6IAqmYY8Tj6GX6MfgKkDfh/RI393Yu+oagmAOfUNBUhfSIQ7Z9WkCA==
-length: 1137
+edSignature: oeDkAQiX71WynfVl0jb9WnXsceeBKpRZQtCrkPeQ+hYvbNxw8ejhXuL0Sl4f3g4MSMt3T+ZHWw/h3CKB0y4gDA==
+length: 10220
 -->
